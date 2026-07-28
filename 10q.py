@@ -9,7 +9,7 @@ if d=="left":
 
     b=a[n:]+a[:n]
 
-else:
+else:   
 
     b=a[-n:]+a[:-n]
 

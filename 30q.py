@@ -20,5 +20,3 @@ with Database():
 
     print("Working with database")
 
-    # If error happens,
-    # __exit__ still runs

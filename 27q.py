@@ -7,4 +7,4 @@ filter(lambda x:x%2==0,a))
 )
 
 
-print(b)
+print(b)            

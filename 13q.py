@@ -7,4 +7,4 @@ a=[
 b=sorted(a,key=lambda x:x["salary"],reverse=True)
 
 
-print(b)
+print(b)    

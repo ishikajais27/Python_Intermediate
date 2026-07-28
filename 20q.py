@@ -32,4 +32,4 @@ n=int(input("Maximum exponent: "))
 
 for x in PowerOfTwo(n):
 
-    print(x)
+    print(x)    
